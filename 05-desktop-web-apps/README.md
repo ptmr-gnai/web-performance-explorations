@@ -1,6 +1,11 @@
 # Desktop Web Apps (Tauri, Electron) vs Pure Web
 
-## Status: Research Planned
+## Status: Research In Progress
+
+## Deep Dive
+
+See [TAURI_EDITOR_ARCHITECTURE.md](./TAURI_EDITOR_ARCHITECTURE.md) for a detailed
+architecture study of building a VS Code replacement with Tauri + React + WASM.
 
 ## Summary
 
